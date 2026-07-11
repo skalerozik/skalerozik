@@ -1,4 +1,13 @@
-## Hi there 👋
+## Wassup 👋
+
+- 🔭 I’m currently working on korpOS
+- 🌱 I’m currently learning **C and C++**
+---
+## Programming languages,i know:
+
+- ![Python](https://img.icons8.com/color/48/000000/python--v1.png) Python
+- ![Assembly](https://img.icons8.com/?size=50&id=gVK745a4Vaur&format=png&color=000000) Assembly
+- ![HTML](https://img.icons8.com/color/48/000000/html-5.png) HTML
 
 <!--
 **skalerozik/skalerozik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
